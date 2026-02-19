@@ -1,0 +1,24 @@
+Hola lpavon! El programa se ejecuta en atocatl-gpu-04.
+El tiempo de inicio es Fri Feb  6 13:47:24 CST 2026.
+Me encuentro en /trabajo/lpavon/hpc-examples.
+Fri Feb  6 13:47:24 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3070 Ti     On  |   00000000:01:00.0 Off |                  N/A |
+|  0%   50C    P8             28W /  310W |       9MiB /   8192MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+El tiempo de finalización es Fri Feb  6 13:47:24 CST 2026.
